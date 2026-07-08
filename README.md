@@ -1,5 +1,9 @@
 # fable-skills
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ozturkoglu/fable-skills?style=flat)](https://github.com/ozturkoglu/fable-skills/stargazers)
+[![Made for Claude Code](https://img.shields.io/badge/made%20for-Claude%20Code-d97757)](https://docs.claude.com/en/docs/claude-code)
+
 Three small, independent [Claude Code](https://docs.claude.com/en/docs/claude-code) skills that keep long agentic coding sessions honest and cheap: don't flag a problem you haven't confirmed, don't burn a frontier model on work a cheap one can do, and don't let your own setup rot. Each is a plain-language `SKILL.md` you can read in two minutes and drop in today.
 
 No shared runtime, no dependencies between them, nothing to install beyond copying a folder. Use one, two, or all three.
